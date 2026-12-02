@@ -1,0 +1,1001 @@
+Student_ID,Age,Gender,Study_Hours,Attendance,Assignment_Score,Quiz_Score,Exam_Score,Internet_Access,Study_Method,Parental_Support,Academic_Performance
+1,22,Female,6,58,89,87,72,Yes,Group Study,Low,Low
+2,19,Male,1,96,52,52,83,No,Self Study,Medium,High
+3,23,Male,11,64,78,79,62,No,Self Study,Low,Low
+4,20,Male,9,97,90,50,92,Yes,Group Study,High,High
+5,22,Male,9,95,78,79,78,No,Group Study,Low,High
+6,18,Female,2,89,83,94,85,No,Tutoring,Low,High
+7,22,Female,3,67,83,81,71,Yes,Self Study,Medium,Low
+8,23,Male,5,91,77,77,96,No,Tutoring,Low,High
+9,20,Male,5,69,62,70,85,Yes,Group Study,Medium,Low
+10,19,Male,1,55,64,95,58,No,Group Study,High,Low
+11,23,Male,8,61,72,62,88,Yes,Tutoring,Medium,Low
+12,23,Male,8,51,93,76,100,No,Group Study,Medium,Low
+13,18,Male,4,56,75,85,68,No,Self Study,Low,Low
+14,21,Female,7,65,53,56,87,No,Tutoring,High,Low
+15,20,Male,11,52,75,71,55,No,Self Study,Medium,Low
+16,17,Female,10,94,89,59,96,Yes,Self Study,Low,High
+17,23,Female,3,52,58,88,64,Yes,Self Study,Low,Low
+18,21,Male,6,76,54,64,69,Yes,Tutoring,Medium,Low
+19,17,Female,10,99,81,64,58,Yes,Group Study,Low,Low
+20,20,Female,10,92,69,53,81,Yes,Self Study,Medium,High
+21,16,Female,9,89,99,81,53,Yes,Self Study,Medium,Low
+22,21,Female,1,87,60,72,99,Yes,Self Study,Medium,High
+23,24,Female,5,82,64,55,67,No,Group Study,High,Low
+24,16,Female,4,77,81,73,54,No,Group Study,Medium,Low
+25,18,Male,8,50,77,69,69,No,Tutoring,Low,Low
+26,22,Female,11,57,71,86,72,No,Group Study,High,Low
+27,19,Female,1,86,90,69,60,Yes,Tutoring,Low,Low
+28,24,Female,9,81,66,61,86,Yes,Tutoring,High,High
+29,18,Male,6,97,75,82,71,Yes,Tutoring,High,Low
+30,20,Female,4,92,93,77,53,No,Tutoring,High,Low
+31,18,Male,9,86,56,57,78,Yes,Tutoring,High,High
+32,22,Female,11,53,91,50,93,No,Self Study,Low,Low
+33,20,Male,5,79,75,86,83,Yes,Group Study,Medium,High
+34,24,Male,5,55,74,71,62,Yes,Self Study,Low,Low
+35,22,Female,5,95,59,55,91,Yes,Tutoring,Medium,High
+36,17,Female,1,68,94,70,58,Yes,Group Study,Low,Low
+37,19,Male,1,81,68,81,91,No,Self Study,High,High
+38,24,Female,8,58,60,84,80,No,Self Study,High,Low
+39,17,Male,8,61,62,64,56,Yes,Tutoring,Medium,Low
+40,24,Male,6,60,57,54,53,No,Self Study,Medium,Low
+41,20,Male,11,95,89,95,68,Yes,Self Study,Low,Low
+42,17,Male,4,65,53,99,91,Yes,Self Study,Medium,Low
+43,19,Male,2,50,96,97,79,Yes,Self Study,Low,Low
+44,22,Female,2,94,80,55,80,Yes,Self Study,Medium,High
+45,23,Male,9,70,77,74,84,No,Tutoring,Medium,Low
+46,18,Male,5,79,60,95,70,Yes,Tutoring,Medium,Low
+47,16,Female,4,62,92,89,80,Yes,Self Study,High,Low
+48,19,Male,10,83,50,78,68,No,Tutoring,High,Low
+49,17,Female,1,53,98,56,80,Yes,Tutoring,Low,Low
+50,23,Female,7,77,96,89,81,No,Group Study,Medium,High
+51,19,Female,3,87,87,62,51,Yes,Self Study,Low,Low
+52,17,Male,6,80,73,87,59,Yes,Tutoring,Medium,Low
+53,21,Male,5,76,96,67,51,Yes,Tutoring,High,Low
+54,21,Male,5,54,80,51,51,Yes,Self Study,High,Low
+55,19,Female,11,74,90,57,73,Yes,Group Study,Medium,Low
+56,21,Male,5,52,95,60,66,Yes,Self Study,Medium,Low
+57,17,Female,1,82,99,82,81,No,Group Study,High,High
+58,17,Male,1,53,75,87,65,Yes,Self Study,High,Low
+59,19,Female,3,74,98,97,65,No,Self Study,Low,Low
+60,23,Male,10,69,99,76,95,No,Self Study,High,Low
+61,22,Male,4,83,54,69,88,Yes,Self Study,Medium,High
+62,24,Male,5,75,69,61,80,No,Group Study,Low,High
+63,23,Female,2,54,90,92,92,Yes,Group Study,Medium,Low
+64,20,Female,8,84,60,80,73,No,Tutoring,Low,Low
+65,17,Male,11,77,82,76,50,Yes,Self Study,Medium,Low
+66,20,Male,11,78,99,81,60,No,Group Study,High,Low
+67,23,Female,2,58,87,59,70,No,Group Study,Medium,Low
+68,24,Female,9,87,76,52,53,Yes,Group Study,Low,Low
+69,24,Female,2,99,83,94,56,No,Self Study,Medium,Low
+70,16,Male,9,55,64,76,75,Yes,Tutoring,Low,Low
+71,24,Female,7,68,81,84,96,Yes,Group Study,Medium,Low
+72,22,Male,8,93,70,80,99,Yes,Self Study,High,High
+73,24,Female,11,60,95,64,61,Yes,Group Study,High,Low
+74,23,Male,2,51,54,65,80,Yes,Group Study,Medium,Low
+75,16,Female,7,96,55,62,66,No,Tutoring,Medium,Low
+76,23,Female,6,93,87,98,82,No,Group Study,Medium,High
+77,23,Female,4,93,71,84,60,No,Group Study,Low,Low
+78,18,Female,7,58,67,60,77,Yes,Self Study,Medium,Low
+79,16,Female,4,70,63,70,81,No,Self Study,Medium,Low
+80,23,Male,2,73,59,100,50,No,Tutoring,Low,Low
+81,18,Female,10,83,95,60,96,No,Self Study,High,High
+82,18,Female,7,71,62,79,77,No,Self Study,Medium,Low
+83,16,Female,8,52,80,97,91,No,Tutoring,Medium,Low
+84,20,Male,2,61,79,84,56,Yes,Group Study,High,Low
+85,22,Female,5,77,52,71,51,Yes,Tutoring,High,Low
+86,24,Male,1,79,79,87,91,No,Self Study,Low,High
+87,22,Female,7,75,55,80,73,Yes,Tutoring,Medium,Low
+88,24,Female,8,97,78,63,53,Yes,Group Study,Medium,Low
+89,23,Male,6,70,57,73,93,No,Tutoring,Low,Low
+90,17,Female,5,77,93,99,68,No,Self Study,High,Low
+91,16,Male,6,75,94,98,75,Yes,Self Study,Low,High
+92,22,Male,2,82,92,81,60,No,Tutoring,High,Low
+93,22,Female,1,70,93,85,89,Yes,Group Study,Low,Low
+94,23,Male,7,84,82,81,99,Yes,Tutoring,High,High
+95,20,Female,7,83,66,64,92,No,Group Study,Low,High
+96,18,Female,10,90,97,92,60,Yes,Group Study,High,Low
+97,23,Male,11,100,60,84,94,Yes,Tutoring,High,High
+98,21,Male,10,96,62,52,52,Yes,Group Study,High,Low
+99,18,Male,2,67,99,65,61,No,Self Study,High,Low
+100,16,Male,2,60,60,54,52,No,Tutoring,High,Low
+101,18,Female,1,72,80,70,91,No,Group Study,Medium,Low
+102,20,Female,10,97,77,59,76,No,Self Study,High,High
+103,18,Male,8,71,93,68,98,Yes,Tutoring,Medium,Low
+104,16,Female,8,66,55,74,51,No,Self Study,High,Low
+105,20,Female,1,54,90,53,98,No,Self Study,Medium,Low
+106,22,Female,11,93,65,78,65,No,Self Study,Medium,Low
+107,22,Female,8,60,53,68,51,No,Group Study,Low,Low
+108,24,Male,9,79,84,92,79,Yes,Tutoring,High,High
+109,18,Male,4,64,97,51,69,Yes,Tutoring,Low,Low
+110,22,Female,1,76,75,59,87,Yes,Group Study,Low,High
+111,16,Male,1,84,61,92,77,No,Tutoring,High,High
+112,19,Male,3,82,60,74,74,No,Self Study,Low,Low
+113,19,Male,5,69,86,69,81,Yes,Tutoring,High,Low
+114,20,Female,5,65,74,97,59,No,Group Study,Low,Low
+115,22,Female,9,83,67,68,91,No,Self Study,High,High
+116,22,Female,10,51,68,72,89,Yes,Group Study,High,Low
+117,19,Male,2,84,72,73,82,Yes,Self Study,High,High
+118,22,Female,2,89,87,60,62,No,Self Study,Medium,Low
+119,18,Female,6,77,67,95,90,No,Tutoring,Low,High
+120,21,Male,9,96,75,83,91,No,Self Study,Medium,High
+121,17,Female,1,88,55,77,96,Yes,Group Study,Low,High
+122,24,Female,9,55,53,54,86,Yes,Tutoring,Low,Low
+123,20,Male,9,58,93,54,65,Yes,Group Study,Low,Low
+124,21,Male,9,69,100,100,94,Yes,Self Study,Medium,Low
+125,19,Male,5,50,78,70,71,No,Group Study,Low,Low
+126,22,Female,9,57,83,61,69,Yes,Group Study,Medium,Low
+127,24,Female,11,72,66,99,99,Yes,Self Study,High,Low
+128,22,Female,4,52,92,53,92,No,Tutoring,Low,Low
+129,16,Male,2,53,92,98,76,No,Group Study,Low,Low
+130,16,Male,6,74,65,91,90,No,Self Study,High,Low
+131,24,Female,4,96,51,69,65,Yes,Tutoring,High,Low
+132,24,Female,6,87,83,87,83,No,Tutoring,Low,High
+133,19,Male,3,64,57,74,81,No,Tutoring,High,Low
+134,24,Male,6,70,62,63,75,Yes,Group Study,Medium,Low
+135,18,Male,2,84,91,60,74,Yes,Group Study,Medium,Low
+136,22,Male,2,95,57,81,51,No,Group Study,Low,Low
+137,21,Female,9,63,79,60,61,Yes,Tutoring,Medium,Low
+138,23,Male,7,85,81,67,89,No,Group Study,Medium,High
+139,24,Female,3,61,85,76,58,No,Self Study,Low,Low
+140,20,Female,11,66,96,67,61,Yes,Group Study,High,Low
+141,16,Female,1,88,79,72,75,No,Group Study,Low,High
+142,18,Male,8,58,50,60,58,Yes,Tutoring,Medium,Low
+143,23,Male,6,84,92,70,59,Yes,Group Study,Low,Low
+144,21,Male,7,62,88,93,81,Yes,Self Study,Low,Low
+145,23,Male,9,64,66,54,83,No,Tutoring,Medium,Low
+146,24,Female,5,67,69,72,97,Yes,Self Study,Medium,Low
+147,19,Male,1,100,73,90,69,Yes,Tutoring,Low,Low
+148,16,Male,10,82,99,74,88,No,Tutoring,Medium,High
+149,16,Female,7,55,71,90,51,No,Group Study,Medium,Low
+150,19,Male,5,76,78,59,50,No,Self Study,Medium,Low
+151,22,Female,3,72,71,71,100,No,Tutoring,Medium,Low
+152,17,Female,9,76,93,68,85,Yes,Group Study,Medium,High
+153,18,Female,1,83,58,50,73,Yes,Tutoring,Medium,Low
+154,16,Female,1,95,86,56,76,Yes,Tutoring,High,High
+155,20,Female,1,87,59,53,51,No,Tutoring,Low,Low
+156,16,Female,3,63,85,50,80,No,Tutoring,Medium,Low
+157,23,Female,6,85,86,64,63,Yes,Tutoring,Low,Low
+158,16,Female,10,57,77,89,51,No,Tutoring,High,Low
+159,16,Male,11,84,77,61,78,No,Group Study,Medium,High
+160,17,Male,3,68,91,71,64,Yes,Tutoring,Low,Low
+161,17,Male,8,79,92,71,61,Yes,Self Study,Medium,Low
+162,21,Male,10,63,70,99,86,No,Group Study,Medium,Low
+163,22,Female,2,69,73,96,77,No,Self Study,Medium,Low
+164,20,Male,9,98,91,66,69,No,Tutoring,Medium,Low
+165,16,Female,3,74,89,78,88,Yes,Self Study,Medium,Low
+166,16,Male,5,89,51,95,73,Yes,Tutoring,Medium,Low
+167,18,Male,10,73,57,63,70,Yes,Tutoring,Medium,Low
+168,17,Male,8,63,97,99,59,Yes,Group Study,High,Low
+169,20,Female,2,75,76,69,95,Yes,Group Study,High,High
+170,21,Male,6,87,71,99,63,No,Tutoring,Medium,Low
+171,22,Female,5,72,86,97,86,No,Group Study,Medium,Low
+172,19,Female,10,71,76,82,67,No,Self Study,High,Low
+173,22,Male,9,97,78,92,73,Yes,Group Study,High,Low
+174,23,Male,5,68,52,64,63,Yes,Group Study,High,Low
+175,16,Male,2,95,93,61,83,Yes,Self Study,Medium,High
+176,21,Female,5,100,62,89,61,No,Group Study,Low,Low
+177,23,Male,4,52,94,69,71,Yes,Tutoring,Low,Low
+178,20,Female,11,91,59,79,55,Yes,Self Study,Low,Low
+179,19,Female,7,68,85,87,85,No,Tutoring,Low,Low
+180,17,Male,6,58,58,52,94,Yes,Self Study,Medium,Low
+181,21,Male,2,77,76,77,85,No,Tutoring,Low,High
+182,21,Female,11,69,83,75,71,Yes,Tutoring,High,Low
+183,16,Female,11,94,100,79,63,Yes,Group Study,High,Low
+184,24,Female,5,56,50,62,65,No,Tutoring,Low,Low
+185,21,Male,7,63,81,62,85,No,Group Study,High,Low
+186,18,Female,11,58,74,51,74,No,Self Study,Medium,Low
+187,19,Male,7,68,78,86,81,No,Tutoring,Low,Low
+188,19,Female,5,96,56,98,82,No,Tutoring,Low,High
+189,18,Female,9,63,98,87,94,No,Self Study,Medium,Low
+190,18,Male,4,87,52,51,85,Yes,Self Study,High,High
+191,18,Female,11,85,69,85,69,Yes,Tutoring,Medium,Low
+192,19,Male,3,89,69,75,67,No,Self Study,Medium,Low
+193,22,Male,4,66,79,60,87,Yes,Group Study,High,Low
+194,19,Female,5,79,84,57,52,No,Self Study,Medium,Low
+195,24,Male,6,58,84,93,72,Yes,Self Study,High,Low
+196,16,Male,3,82,98,89,81,No,Tutoring,High,High
+197,23,Female,2,74,88,92,94,Yes,Group Study,Medium,Low
+198,22,Male,4,63,76,71,65,Yes,Self Study,High,Low
+199,17,Male,5,60,75,69,54,Yes,Group Study,Medium,Low
+200,23,Male,4,84,63,57,53,Yes,Group Study,High,Low
+201,16,Female,11,90,66,78,70,Yes,Group Study,Low,Low
+202,24,Male,3,63,67,89,89,No,Tutoring,High,Low
+203,24,Female,8,79,94,75,100,No,Self Study,High,High
+204,17,Female,10,90,78,79,63,No,Tutoring,Medium,Low
+205,22,Male,4,53,69,66,88,Yes,Self Study,High,Low
+206,18,Male,2,53,76,69,80,No,Self Study,Low,Low
+207,22,Male,2,77,67,65,63,Yes,Tutoring,Low,Low
+208,24,Female,1,57,53,95,55,Yes,Group Study,High,Low
+209,19,Male,4,51,50,92,61,Yes,Group Study,High,Low
+210,16,Male,10,90,99,56,65,No,Self Study,Low,Low
+211,17,Male,9,95,50,65,66,Yes,Tutoring,Medium,Low
+212,16,Male,11,71,75,94,94,No,Group Study,Low,Low
+213,20,Male,7,90,94,96,72,No,Group Study,Low,Low
+214,20,Female,10,65,69,97,63,Yes,Self Study,High,Low
+215,22,Female,7,78,72,76,56,Yes,Self Study,High,Low
+216,24,Male,7,98,59,72,95,No,Tutoring,Low,High
+217,24,Male,8,97,60,73,81,No,Self Study,Medium,High
+218,18,Male,1,79,90,58,64,No,Group Study,Low,Low
+219,18,Male,10,61,90,84,93,No,Group Study,Low,Low
+220,18,Female,10,84,54,100,66,No,Group Study,Medium,Low
+221,19,Male,8,60,50,69,90,No,Group Study,Low,Low
+222,23,Female,4,95,66,86,96,Yes,Tutoring,Low,High
+223,21,Female,4,99,71,91,93,No,Tutoring,High,High
+224,23,Male,4,70,83,66,83,No,Self Study,Medium,Low
+225,16,Female,6,70,94,96,54,No,Self Study,High,Low
+226,23,Female,7,54,90,80,94,No,Self Study,High,Low
+227,19,Female,6,97,78,57,76,Yes,Tutoring,Medium,High
+228,16,Female,1,69,53,64,72,Yes,Group Study,Medium,Low
+229,23,Male,8,86,54,80,89,No,Self Study,Low,High
+230,19,Male,10,52,60,79,63,No,Group Study,High,Low
+231,21,Female,11,93,100,95,64,No,Self Study,Medium,Low
+232,23,Male,7,82,70,69,92,Yes,Self Study,High,High
+233,19,Male,6,58,84,88,82,Yes,Self Study,High,Low
+234,18,Male,6,58,61,61,80,Yes,Self Study,Medium,Low
+235,24,Male,5,53,75,98,84,Yes,Self Study,Low,Low
+236,18,Male,6,84,100,66,66,Yes,Group Study,High,Low
+237,24,Female,9,66,68,91,77,Yes,Self Study,Medium,Low
+238,17,Male,10,83,94,79,68,No,Group Study,Low,Low
+239,17,Male,9,73,56,78,95,Yes,Tutoring,High,Low
+240,17,Male,10,81,96,68,72,Yes,Self Study,Medium,Low
+241,21,Male,8,50,56,95,81,No,Group Study,High,Low
+242,18,Female,10,57,75,60,89,Yes,Tutoring,Medium,Low
+243,24,Female,9,94,89,83,62,No,Tutoring,Medium,Low
+244,19,Female,10,72,54,99,69,Yes,Tutoring,High,Low
+245,16,Female,8,96,70,56,84,No,Group Study,High,High
+246,19,Male,8,89,63,93,54,No,Self Study,Medium,Low
+247,16,Female,1,61,53,83,58,No,Self Study,Low,Low
+248,20,Male,10,61,72,69,78,No,Group Study,High,Low
+249,19,Male,11,95,91,99,55,No,Self Study,Medium,Low
+250,23,Male,5,96,69,87,74,Yes,Group Study,Medium,Low
+251,23,Male,4,64,64,73,80,Yes,Self Study,Low,Low
+252,22,Male,2,90,99,59,71,No,Tutoring,Low,Low
+253,18,Female,8,68,94,81,51,No,Self Study,Low,Low
+254,16,Female,3,75,78,64,94,No,Group Study,High,High
+255,16,Female,4,78,57,86,54,Yes,Group Study,Medium,Low
+256,18,Female,7,71,90,69,76,No,Tutoring,Medium,Low
+257,21,Male,10,89,97,52,74,No,Group Study,Medium,Low
+258,22,Female,9,70,68,86,57,No,Self Study,Low,Low
+259,21,Male,2,100,97,89,50,No,Self Study,Medium,Low
+260,21,Female,3,87,88,57,69,Yes,Tutoring,High,Low
+261,21,Male,4,69,95,89,93,No,Group Study,Low,Low
+262,18,Male,10,78,77,93,72,No,Tutoring,Low,Low
+263,21,Female,1,100,95,72,81,Yes,Self Study,Low,High
+264,23,Male,7,53,76,89,60,No,Tutoring,Low,Low
+265,17,Male,2,56,53,60,88,No,Group Study,High,Low
+266,20,Female,5,77,64,95,96,Yes,Tutoring,Medium,High
+267,16,Male,1,77,84,57,73,Yes,Group Study,High,Low
+268,16,Female,3,53,86,78,60,Yes,Group Study,Medium,Low
+269,20,Female,2,71,50,79,78,No,Self Study,High,Low
+270,18,Female,1,61,52,59,75,No,Self Study,Low,Low
+271,19,Male,7,94,96,88,65,Yes,Self Study,Low,Low
+272,18,Male,5,52,73,77,84,Yes,Group Study,High,Low
+273,16,Male,1,71,76,98,69,Yes,Tutoring,High,Low
+274,16,Female,6,93,89,85,95,No,Group Study,Medium,High
+275,20,Male,5,51,85,62,52,No,Self Study,High,Low
+276,21,Female,3,73,83,81,50,Yes,Self Study,High,Low
+277,18,Female,7,83,78,85,96,No,Tutoring,Medium,High
+278,24,Male,11,76,73,86,50,Yes,Self Study,Medium,Low
+279,20,Female,10,90,73,75,66,No,Self Study,Medium,Low
+280,23,Male,9,50,91,71,51,No,Self Study,High,Low
+281,16,Male,9,57,53,53,78,No,Tutoring,Medium,Low
+282,20,Male,9,72,52,80,69,No,Group Study,Low,Low
+283,18,Male,2,87,83,67,55,Yes,Self Study,Low,Low
+284,16,Male,3,55,98,87,57,No,Tutoring,Low,Low
+285,19,Female,7,71,72,73,78,No,Self Study,High,Low
+286,20,Female,5,74,72,72,97,Yes,Tutoring,Low,Low
+287,22,Female,2,67,94,71,100,No,Self Study,High,Low
+288,16,Male,3,66,54,51,82,Yes,Tutoring,High,Low
+289,18,Male,10,61,80,80,52,Yes,Self Study,Low,Low
+290,17,Male,6,55,90,60,84,No,Group Study,Medium,Low
+291,24,Female,7,75,55,77,54,No,Self Study,High,Low
+292,21,Male,9,76,86,95,76,Yes,Tutoring,Low,High
+293,18,Female,1,57,59,81,93,Yes,Self Study,High,Low
+294,23,Female,11,68,89,54,61,Yes,Group Study,Medium,Low
+295,23,Male,7,91,56,87,69,No,Self Study,Medium,Low
+296,17,Male,8,50,88,59,94,Yes,Tutoring,Low,Low
+297,21,Female,3,78,87,89,69,Yes,Tutoring,High,Low
+298,22,Male,4,94,70,95,58,Yes,Group Study,High,Low
+299,17,Female,10,98,69,73,88,No,Tutoring,High,High
+300,17,Male,6,84,52,84,53,Yes,Self Study,High,Low
+301,16,Male,10,89,100,93,100,No,Self Study,Low,High
+302,23,Female,7,63,71,97,68,No,Self Study,Medium,Low
+303,16,Male,4,84,96,72,87,Yes,Tutoring,Low,High
+304,24,Female,8,97,53,66,76,No,Self Study,High,High
+305,21,Male,5,94,77,50,94,Yes,Self Study,High,High
+306,22,Female,1,69,61,80,92,No,Self Study,Medium,Low
+307,22,Female,4,98,87,80,62,No,Group Study,High,Low
+308,18,Male,3,62,100,91,62,Yes,Tutoring,Low,Low
+309,17,Female,9,87,85,91,71,Yes,Tutoring,Low,Low
+310,24,Male,8,98,96,83,77,Yes,Tutoring,Medium,High
+311,23,Male,1,95,90,58,96,No,Group Study,Low,High
+312,22,Male,11,98,54,71,94,No,Tutoring,Low,High
+313,24,Female,6,57,62,62,71,Yes,Group Study,Low,Low
+314,19,Female,9,92,72,74,92,Yes,Group Study,Low,High
+315,19,Male,7,69,99,97,68,No,Tutoring,High,Low
+316,16,Male,4,82,79,67,57,No,Self Study,Low,Low
+317,23,Female,1,75,86,100,57,No,Self Study,Medium,Low
+318,18,Male,2,88,74,61,91,Yes,Tutoring,Medium,High
+319,22,Male,5,70,97,89,75,No,Tutoring,Low,Low
+320,17,Female,11,98,76,66,97,Yes,Group Study,Medium,High
+321,17,Male,5,91,100,64,100,No,Tutoring,Low,High
+322,22,Female,8,92,63,91,75,No,Group Study,Medium,High
+323,21,Male,6,90,97,64,72,Yes,Tutoring,Medium,Low
+324,18,Female,8,58,96,64,92,Yes,Self Study,Low,Low
+325,24,Male,2,73,85,88,62,Yes,Self Study,Low,Low
+326,21,Male,3,86,88,62,77,No,Tutoring,High,High
+327,21,Female,6,98,65,66,58,No,Group Study,Low,Low
+328,16,Male,10,90,71,81,69,No,Self Study,Low,Low
+329,19,Female,3,66,70,58,68,Yes,Group Study,High,Low
+330,21,Male,6,73,70,89,97,No,Tutoring,Low,Low
+331,21,Female,6,70,57,69,88,Yes,Tutoring,Low,Low
+332,20,Female,2,100,98,75,100,Yes,Self Study,High,High
+333,16,Female,7,88,65,76,61,Yes,Tutoring,Low,Low
+334,23,Female,2,90,80,70,64,No,Self Study,Low,Low
+335,20,Male,6,88,91,67,80,No,Group Study,High,High
+336,20,Male,1,62,59,62,63,Yes,Self Study,High,Low
+337,22,Female,3,60,81,65,60,No,Self Study,Medium,Low
+338,19,Female,2,95,83,58,75,Yes,Group Study,Low,High
+339,21,Female,7,68,58,61,91,Yes,Self Study,Medium,Low
+340,19,Male,4,60,66,93,76,No,Self Study,Medium,Low
+341,18,Male,8,62,60,87,60,Yes,Tutoring,High,Low
+342,22,Male,6,95,81,68,87,Yes,Group Study,Low,High
+343,23,Male,10,94,59,56,83,No,Self Study,Low,High
+344,19,Female,4,50,71,84,92,Yes,Group Study,High,Low
+345,17,Female,5,89,66,97,68,Yes,Group Study,Medium,Low
+346,18,Female,9,93,53,67,55,Yes,Self Study,High,Low
+347,16,Male,7,68,97,65,95,Yes,Tutoring,Low,Low
+348,23,Male,10,61,96,88,87,Yes,Group Study,High,Low
+349,18,Male,9,57,74,53,98,Yes,Self Study,Low,Low
+350,22,Female,7,57,70,74,91,Yes,Group Study,Medium,Low
+351,20,Female,1,94,86,81,77,No,Tutoring,Low,High
+352,20,Male,8,61,87,89,50,No,Tutoring,Medium,Low
+353,22,Female,4,97,98,62,84,Yes,Tutoring,Medium,High
+354,24,Male,3,82,50,94,89,Yes,Self Study,Low,High
+355,20,Male,7,94,74,66,57,No,Self Study,Low,Low
+356,16,Female,3,75,100,98,96,No,Tutoring,Medium,High
+357,16,Male,8,88,85,86,56,No,Self Study,High,Low
+358,17,Female,6,77,66,55,60,No,Tutoring,Low,Low
+359,21,Male,5,54,90,68,88,No,Self Study,Medium,Low
+360,24,Female,4,57,73,62,53,Yes,Tutoring,Medium,Low
+361,23,Female,8,74,51,75,74,No,Group Study,High,Low
+362,20,Female,8,76,89,63,61,No,Tutoring,Low,Low
+363,16,Male,1,95,64,80,75,No,Tutoring,Medium,High
+364,22,Male,9,72,81,53,87,Yes,Self Study,High,Low
+365,20,Female,5,79,88,88,95,Yes,Self Study,Medium,High
+366,21,Female,4,94,55,57,61,Yes,Self Study,Low,Low
+367,22,Male,6,96,50,74,92,Yes,Self Study,High,High
+368,18,Male,6,72,96,62,100,Yes,Self Study,Medium,Low
+369,18,Male,2,98,72,81,86,Yes,Self Study,High,High
+370,20,Female,8,96,88,87,95,No,Group Study,Low,High
+371,21,Male,7,69,66,87,73,Yes,Tutoring,High,Low
+372,24,Male,1,67,83,77,65,Yes,Tutoring,Low,Low
+373,20,Female,5,67,90,79,62,No,Tutoring,Medium,Low
+374,16,Male,6,51,78,52,74,Yes,Group Study,Low,Low
+375,19,Male,4,53,58,77,53,No,Tutoring,Medium,Low
+376,20,Male,2,79,62,52,60,No,Group Study,Medium,Low
+377,20,Female,4,82,55,94,81,Yes,Group Study,Low,High
+378,22,Female,1,85,55,83,98,No,Group Study,Medium,High
+379,19,Female,7,67,69,65,56,No,Tutoring,High,Low
+380,16,Female,2,86,52,71,95,No,Group Study,Medium,High
+381,20,Female,2,68,66,81,60,No,Tutoring,Low,Low
+382,22,Female,9,96,98,87,77,Yes,Tutoring,High,High
+383,21,Female,5,77,61,57,90,No,Self Study,High,High
+384,20,Male,2,89,97,57,72,Yes,Self Study,Medium,Low
+385,19,Male,11,69,96,55,94,No,Group Study,Medium,Low
+386,17,Female,9,98,94,63,72,No,Group Study,Low,Low
+387,19,Male,9,82,50,81,99,No,Tutoring,High,High
+388,18,Male,1,61,66,84,77,Yes,Group Study,Low,Low
+389,16,Female,11,100,52,59,92,Yes,Group Study,Medium,High
+390,23,Male,3,64,75,52,96,Yes,Tutoring,High,Low
+391,20,Male,4,90,64,61,75,No,Group Study,Low,High
+392,19,Male,7,88,85,98,74,No,Group Study,Low,Low
+393,23,Male,10,51,81,80,78,No,Tutoring,Low,Low
+394,22,Male,4,78,81,78,68,No,Tutoring,Low,Low
+395,17,Female,2,90,53,54,82,Yes,Self Study,Low,High
+396,16,Female,7,59,67,74,85,No,Tutoring,High,Low
+397,19,Female,6,51,98,90,63,Yes,Self Study,Low,Low
+398,23,Male,3,100,68,80,63,No,Group Study,High,Low
+399,17,Female,6,60,92,70,84,Yes,Tutoring,Low,Low
+400,18,Male,11,62,84,69,79,Yes,Tutoring,Medium,Low
+401,16,Male,6,59,89,88,77,No,Tutoring,Medium,Low
+402,16,Male,5,63,63,71,66,No,Group Study,Low,Low
+403,18,Male,4,67,82,53,52,Yes,Self Study,Medium,Low
+404,20,Female,10,100,63,62,65,No,Group Study,High,Low
+405,18,Female,1,58,83,94,95,No,Group Study,Low,Low
+406,16,Male,10,88,53,91,79,Yes,Tutoring,High,High
+407,16,Female,6,77,73,99,78,Yes,Self Study,Low,High
+408,23,Male,2,52,78,98,94,Yes,Group Study,Medium,Low
+409,17,Female,3,69,68,69,64,Yes,Tutoring,High,Low
+410,18,Female,8,55,55,62,95,No,Group Study,Medium,Low
+411,17,Male,10,76,82,66,74,Yes,Group Study,Medium,Low
+412,18,Female,6,51,98,85,100,Yes,Tutoring,Low,Low
+413,22,Male,3,78,89,82,87,Yes,Tutoring,High,High
+414,16,Female,7,87,68,50,91,No,Self Study,Medium,High
+415,23,Male,4,52,50,64,96,Yes,Group Study,Low,Low
+416,17,Male,9,65,54,62,87,No,Tutoring,Low,Low
+417,18,Female,5,79,76,66,72,Yes,Tutoring,Low,Low
+418,24,Female,3,89,65,73,74,Yes,Self Study,Medium,Low
+419,22,Male,2,51,55,57,91,No,Self Study,Low,Low
+420,19,Female,11,66,89,99,56,Yes,Tutoring,High,Low
+421,20,Female,2,90,62,76,71,Yes,Self Study,High,Low
+422,17,Male,3,61,97,94,66,No,Tutoring,Medium,Low
+423,23,Male,2,84,84,72,67,Yes,Group Study,High,Low
+424,19,Female,4,92,68,95,98,Yes,Self Study,Low,High
+425,24,Male,2,50,61,57,90,Yes,Group Study,Medium,Low
+426,20,Male,10,94,65,57,59,Yes,Group Study,Low,Low
+427,24,Male,9,64,92,75,59,No,Group Study,Medium,Low
+428,19,Female,2,75,59,96,56,Yes,Tutoring,Medium,Low
+429,20,Female,9,86,74,62,97,No,Group Study,Low,High
+430,24,Male,6,70,69,88,99,Yes,Group Study,High,Low
+431,23,Female,1,98,80,86,87,No,Group Study,High,High
+432,18,Male,4,80,53,98,76,Yes,Tutoring,Medium,High
+433,16,Female,1,74,93,77,82,No,Group Study,Low,Low
+434,18,Male,6,72,72,74,50,Yes,Group Study,Low,Low
+435,19,Male,4,73,51,65,93,No,Self Study,Medium,Low
+436,17,Female,3,87,71,51,83,No,Tutoring,High,High
+437,16,Male,3,77,100,67,53,Yes,Group Study,Low,Low
+438,22,Female,9,70,86,66,66,No,Self Study,High,Low
+439,23,Female,6,92,57,79,53,Yes,Tutoring,High,Low
+440,22,Male,9,67,56,88,92,Yes,Tutoring,Medium,Low
+441,20,Male,5,85,63,62,75,Yes,Tutoring,Medium,High
+442,16,Female,2,84,52,81,53,Yes,Tutoring,High,Low
+443,22,Male,8,94,99,99,50,Yes,Tutoring,Low,Low
+444,22,Male,5,58,65,78,56,No,Tutoring,Low,Low
+445,24,Male,2,87,68,95,79,Yes,Group Study,Medium,High
+446,18,Male,4,79,100,79,99,Yes,Group Study,High,High
+447,24,Male,9,93,67,67,58,Yes,Group Study,Low,Low
+448,16,Female,4,83,65,62,84,Yes,Group Study,Low,High
+449,16,Female,4,81,57,92,57,Yes,Self Study,Medium,Low
+450,19,Male,2,52,82,70,73,Yes,Group Study,High,Low
+451,24,Male,6,52,98,79,68,No,Tutoring,Low,Low
+452,21,Male,11,77,61,70,85,No,Group Study,Medium,High
+453,18,Female,2,93,60,97,99,Yes,Group Study,Low,High
+454,16,Male,7,64,54,66,92,No,Tutoring,Low,Low
+455,19,Female,3,90,76,89,76,Yes,Group Study,Low,High
+456,24,Female,3,72,61,68,81,Yes,Group Study,Medium,Low
+457,18,Female,5,89,66,64,63,Yes,Group Study,High,Low
+458,24,Male,3,60,55,58,67,Yes,Self Study,Medium,Low
+459,22,Female,2,97,82,59,77,Yes,Group Study,High,High
+460,19,Male,10,81,54,93,78,No,Tutoring,Low,High
+461,18,Female,9,85,77,80,65,No,Tutoring,High,Low
+462,20,Male,2,82,63,72,84,No,Group Study,Low,High
+463,20,Female,11,73,54,79,96,No,Group Study,Low,Low
+464,18,Male,2,88,82,82,80,Yes,Group Study,Medium,High
+465,24,Female,8,83,99,58,53,No,Tutoring,Low,Low
+466,19,Male,9,77,97,96,86,Yes,Tutoring,Medium,High
+467,20,Male,7,86,90,50,66,No,Self Study,High,Low
+468,19,Male,3,56,68,93,88,No,Self Study,High,Low
+469,20,Male,9,53,71,84,97,No,Self Study,Low,Low
+470,22,Female,3,86,54,60,95,No,Tutoring,Medium,High
+471,24,Female,5,50,51,83,75,Yes,Self Study,Low,Low
+472,22,Male,9,50,79,65,97,No,Group Study,Medium,Low
+473,20,Female,3,96,96,58,88,No,Group Study,Medium,High
+474,22,Male,7,69,88,81,90,Yes,Tutoring,Medium,Low
+475,20,Male,1,68,53,64,53,Yes,Self Study,High,Low
+476,18,Female,4,78,82,61,79,No,Group Study,Medium,High
+477,22,Male,4,59,62,82,79,Yes,Tutoring,High,Low
+478,17,Male,7,67,69,94,71,Yes,Self Study,Medium,Low
+479,24,Female,8,77,56,63,60,Yes,Group Study,High,Low
+480,16,Male,1,84,64,57,51,No,Self Study,High,Low
+481,21,Male,5,92,72,57,93,Yes,Tutoring,High,High
+482,22,Male,7,96,63,76,61,No,Self Study,Low,Low
+483,23,Male,4,80,72,61,79,No,Tutoring,Medium,High
+484,24,Female,4,76,68,50,85,No,Self Study,Low,High
+485,17,Female,4,60,78,92,67,No,Group Study,Medium,Low
+486,17,Female,6,98,69,89,75,Yes,Tutoring,Medium,High
+487,20,Male,7,98,78,91,56,No,Tutoring,Low,Low
+488,20,Male,2,87,73,100,50,Yes,Tutoring,High,Low
+489,21,Female,5,54,67,60,75,No,Self Study,Medium,Low
+490,18,Male,4,57,59,88,72,Yes,Self Study,High,Low
+491,23,Male,3,83,90,92,75,No,Group Study,Low,High
+492,16,Male,7,97,57,80,94,Yes,Tutoring,High,High
+493,21,Male,11,61,75,66,55,No,Tutoring,Medium,Low
+494,19,Female,6,87,78,82,55,No,Self Study,Medium,Low
+495,16,Female,7,50,59,81,93,Yes,Self Study,Medium,Low
+496,22,Female,5,80,66,78,57,No,Group Study,Low,Low
+497,24,Male,6,53,51,70,73,No,Group Study,Medium,Low
+498,19,Female,5,98,55,70,71,No,Self Study,Low,Low
+499,19,Female,7,94,54,89,68,Yes,Tutoring,High,Low
+500,21,Male,2,99,77,72,86,No,Group Study,Medium,High
+501,18,Male,11,54,90,55,67,No,Self Study,Medium,Low
+502,21,Female,5,79,54,71,80,Yes,Self Study,Medium,High
+503,22,Female,6,73,67,99,86,Yes,Tutoring,High,Low
+504,18,Female,6,52,75,87,79,Yes,Self Study,Medium,Low
+505,22,Female,5,60,69,86,91,Yes,Self Study,Low,Low
+506,18,Male,10,94,90,94,82,Yes,Group Study,High,High
+507,17,Female,7,53,98,100,59,No,Self Study,High,Low
+508,19,Female,10,75,76,57,86,No,Self Study,High,High
+509,23,Male,8,76,98,90,61,No,Group Study,High,Low
+510,24,Female,7,95,61,98,79,Yes,Tutoring,High,High
+511,22,Male,5,92,56,84,76,No,Tutoring,Low,High
+512,16,Male,1,76,52,100,88,Yes,Group Study,High,High
+513,18,Male,5,91,59,60,58,Yes,Group Study,Medium,Low
+514,24,Female,10,100,83,73,70,No,Tutoring,High,Low
+515,16,Female,2,99,74,98,61,Yes,Tutoring,High,Low
+516,24,Male,5,55,84,70,78,Yes,Tutoring,High,Low
+517,23,Female,5,64,65,100,82,No,Tutoring,High,Low
+518,16,Female,2,79,51,51,92,Yes,Tutoring,High,High
+519,21,Male,5,91,73,89,64,Yes,Group Study,Low,Low
+520,20,Male,4,86,59,68,51,No,Self Study,Low,Low
+521,21,Female,1,86,87,88,88,Yes,Tutoring,High,High
+522,20,Male,3,91,71,77,93,Yes,Tutoring,Low,High
+523,21,Female,1,86,75,66,67,No,Self Study,Medium,Low
+524,20,Female,11,84,92,55,52,No,Self Study,High,Low
+525,20,Female,5,72,88,68,56,No,Self Study,Medium,Low
+526,19,Female,4,55,76,87,92,No,Self Study,Medium,Low
+527,18,Male,7,53,78,77,67,Yes,Self Study,High,Low
+528,18,Male,5,67,96,51,93,Yes,Self Study,Medium,Low
+529,19,Male,10,58,87,87,87,No,Group Study,Medium,Low
+530,24,Male,4,98,69,86,86,Yes,Self Study,Medium,High
+531,17,Female,2,78,76,100,82,Yes,Self Study,High,High
+532,24,Female,4,62,90,53,93,No,Group Study,High,Low
+533,16,Male,2,96,69,71,80,No,Self Study,Medium,High
+534,16,Female,8,66,93,75,60,Yes,Tutoring,High,Low
+535,20,Female,3,94,68,98,53,No,Tutoring,High,Low
+536,21,Female,9,81,69,92,67,No,Self Study,Medium,Low
+537,21,Male,4,97,84,85,53,No,Group Study,High,Low
+538,18,Male,6,71,96,62,98,Yes,Tutoring,Low,Low
+539,22,Male,10,53,51,81,83,No,Group Study,High,Low
+540,24,Female,5,54,79,66,78,Yes,Tutoring,Low,Low
+541,23,Male,10,86,83,90,73,Yes,Self Study,Medium,Low
+542,21,Male,1,90,71,85,71,Yes,Group Study,High,Low
+543,23,Male,9,98,52,95,51,No,Group Study,Medium,Low
+544,20,Male,1,62,55,68,93,No,Group Study,Medium,Low
+545,23,Male,8,83,64,84,55,No,Tutoring,Medium,Low
+546,19,Male,9,94,76,95,91,No,Tutoring,Medium,High
+547,23,Female,9,71,59,89,74,No,Tutoring,Medium,Low
+548,17,Female,1,72,58,77,70,Yes,Self Study,High,Low
+549,20,Male,2,100,82,50,65,Yes,Tutoring,Low,Low
+550,24,Male,1,52,81,91,80,Yes,Self Study,High,Low
+551,19,Female,10,91,97,67,63,No,Group Study,High,Low
+552,21,Female,2,83,55,97,88,Yes,Group Study,High,High
+553,16,Male,10,81,90,89,77,Yes,Self Study,High,High
+554,24,Male,8,94,85,82,81,No,Tutoring,Low,High
+555,16,Male,5,100,51,61,77,No,Self Study,High,High
+556,20,Male,11,98,78,57,100,Yes,Group Study,Medium,High
+557,19,Female,7,70,53,73,98,Yes,Group Study,High,Low
+558,18,Male,2,95,50,65,58,No,Self Study,High,Low
+559,21,Male,8,93,68,99,94,No,Tutoring,Low,High
+560,17,Male,11,70,75,53,71,No,Tutoring,Low,Low
+561,18,Male,6,93,74,87,81,No,Self Study,Medium,High
+562,20,Female,8,60,59,93,54,Yes,Self Study,High,Low
+563,24,Female,1,88,64,76,72,Yes,Tutoring,High,Low
+564,17,Female,1,53,71,58,54,No,Group Study,High,Low
+565,23,Male,7,100,100,96,91,Yes,Self Study,Medium,High
+566,17,Male,8,50,97,65,81,Yes,Tutoring,Low,Low
+567,20,Female,3,77,70,61,59,No,Tutoring,Medium,Low
+568,22,Male,5,73,71,80,88,Yes,Group Study,High,Low
+569,23,Male,1,84,85,73,64,Yes,Group Study,Low,Low
+570,16,Female,7,62,83,63,56,Yes,Group Study,Low,Low
+571,21,Female,5,96,79,94,78,No,Group Study,Medium,High
+572,16,Female,8,83,74,74,96,No,Group Study,Low,High
+573,17,Female,8,60,94,83,52,Yes,Self Study,Low,Low
+574,16,Male,9,85,77,52,68,No,Tutoring,High,Low
+575,20,Male,7,100,50,73,59,No,Self Study,High,Low
+576,24,Female,11,66,98,91,77,No,Self Study,Low,Low
+577,21,Male,1,84,94,58,78,Yes,Self Study,Low,High
+578,16,Female,3,67,53,75,64,Yes,Self Study,Medium,Low
+579,16,Female,8,89,56,69,84,No,Self Study,Medium,High
+580,17,Male,3,71,98,89,55,Yes,Group Study,Low,Low
+581,24,Female,8,73,58,59,61,Yes,Group Study,High,Low
+582,18,Male,1,68,85,68,96,Yes,Tutoring,Low,Low
+583,16,Male,5,86,68,52,87,Yes,Self Study,Low,High
+584,20,Male,4,88,50,73,62,Yes,Tutoring,High,Low
+585,22,Male,5,70,59,54,78,No,Group Study,High,Low
+586,21,Female,8,57,85,52,68,Yes,Group Study,Medium,Low
+587,16,Male,10,77,58,76,52,Yes,Group Study,Medium,Low
+588,20,Female,4,54,94,65,57,Yes,Self Study,Medium,Low
+589,20,Female,11,66,95,98,57,No,Self Study,Medium,Low
+590,21,Female,4,86,91,64,69,No,Group Study,High,Low
+591,18,Female,3,85,81,84,96,No,Tutoring,Low,High
+592,20,Male,7,68,81,61,53,Yes,Tutoring,Medium,Low
+593,22,Male,3,76,55,90,100,No,Group Study,Medium,High
+594,20,Female,3,83,97,93,70,No,Tutoring,High,Low
+595,20,Female,11,60,87,75,52,No,Group Study,High,Low
+596,20,Male,10,94,66,96,94,No,Tutoring,Low,High
+597,18,Female,5,96,59,83,57,Yes,Group Study,Low,Low
+598,16,Male,5,61,99,72,72,No,Tutoring,High,Low
+599,20,Female,6,70,76,80,65,No,Self Study,Medium,Low
+600,24,Male,8,60,99,99,62,Yes,Group Study,Medium,Low
+601,16,Female,10,88,84,69,52,Yes,Group Study,Medium,Low
+602,18,Female,6,77,70,61,97,No,Tutoring,Low,High
+603,19,Male,1,54,74,72,58,Yes,Group Study,Medium,Low
+604,16,Female,8,66,77,53,63,No,Group Study,Medium,Low
+605,16,Female,8,69,96,72,62,Yes,Group Study,High,Low
+606,23,Male,9,90,64,97,56,Yes,Self Study,Medium,Low
+607,17,Female,9,95,53,97,64,No,Self Study,High,Low
+608,23,Male,2,61,78,50,56,Yes,Tutoring,Medium,Low
+609,22,Male,2,55,58,74,87,No,Self Study,Low,Low
+610,17,Female,3,66,76,51,83,Yes,Tutoring,Medium,Low
+611,21,Female,1,100,75,79,90,No,Self Study,Medium,High
+612,21,Female,4,68,68,52,71,Yes,Tutoring,High,Low
+613,18,Female,4,75,77,70,73,Yes,Self Study,High,Low
+614,17,Female,9,97,66,74,98,Yes,Self Study,High,High
+615,16,Female,9,93,92,69,86,Yes,Tutoring,Medium,High
+616,21,Female,9,93,90,98,93,Yes,Group Study,Medium,High
+617,20,Male,10,81,91,71,50,No,Group Study,Low,Low
+618,24,Female,7,55,99,70,59,Yes,Self Study,Medium,Low
+619,16,Male,2,85,69,82,92,No,Tutoring,Low,High
+620,22,Female,10,87,94,87,65,No,Group Study,High,Low
+621,20,Female,5,60,89,64,95,No,Tutoring,High,Low
+622,20,Male,4,82,88,95,57,Yes,Group Study,High,Low
+623,17,Female,11,73,98,64,98,No,Tutoring,Low,Low
+624,18,Female,8,72,72,95,74,Yes,Self Study,Medium,Low
+625,22,Male,2,64,96,74,99,No,Tutoring,High,Low
+626,21,Female,6,76,81,70,61,No,Group Study,Medium,Low
+627,17,Female,5,60,96,73,74,No,Self Study,Medium,Low
+628,21,Female,2,100,82,54,66,No,Tutoring,High,Low
+629,17,Male,11,99,95,55,75,No,Group Study,Low,High
+630,17,Female,10,66,54,98,95,Yes,Self Study,Medium,Low
+631,17,Female,1,100,92,92,97,No,Tutoring,High,High
+632,18,Female,8,63,97,97,63,No,Group Study,Medium,Low
+633,17,Female,2,76,83,93,90,Yes,Tutoring,Medium,High
+634,19,Male,7,67,89,96,85,Yes,Tutoring,Medium,Low
+635,24,Male,9,77,60,72,72,Yes,Self Study,Medium,Low
+636,21,Female,9,100,99,53,92,No,Self Study,Medium,High
+637,16,Female,8,96,52,76,55,No,Group Study,Low,Low
+638,23,Male,11,96,82,67,96,No,Self Study,Low,High
+639,22,Male,10,53,60,70,54,No,Group Study,High,Low
+640,18,Female,9,56,65,77,92,No,Tutoring,Low,Low
+641,16,Male,2,94,67,84,74,No,Tutoring,Low,Low
+642,20,Female,6,84,79,71,67,Yes,Group Study,Low,Low
+643,19,Male,4,97,97,89,62,Yes,Tutoring,Medium,Low
+644,23,Male,4,58,59,72,92,No,Self Study,Medium,Low
+645,16,Male,5,57,67,52,63,No,Tutoring,High,Low
+646,16,Male,3,94,87,89,77,No,Self Study,High,High
+647,19,Female,1,66,68,99,67,No,Group Study,High,Low
+648,23,Male,8,66,85,59,77,No,Group Study,Medium,Low
+649,20,Male,5,98,62,74,100,Yes,Tutoring,Low,High
+650,17,Female,3,82,95,98,76,Yes,Tutoring,Low,High
+651,21,Male,10,81,52,57,81,No,Self Study,Medium,High
+652,20,Male,7,57,59,60,96,Yes,Self Study,High,Low
+653,17,Female,7,68,87,54,58,No,Tutoring,High,Low
+654,18,Male,1,87,50,94,89,No,Tutoring,High,High
+655,24,Female,9,52,76,86,81,No,Group Study,Medium,Low
+656,22,Female,2,54,95,94,69,Yes,Group Study,High,Low
+657,22,Female,5,62,57,87,77,Yes,Group Study,High,Low
+658,21,Female,5,96,100,78,82,No,Tutoring,Medium,High
+659,23,Male,8,95,95,54,53,Yes,Tutoring,Low,Low
+660,19,Female,8,80,91,58,95,Yes,Tutoring,Medium,High
+661,23,Male,7,65,66,97,83,No,Group Study,Medium,Low
+662,19,Male,7,99,58,51,97,Yes,Tutoring,Medium,High
+663,23,Male,11,81,55,50,52,Yes,Self Study,Medium,Low
+664,24,Male,6,71,92,89,75,No,Tutoring,Low,Low
+665,18,Male,6,78,74,100,57,No,Tutoring,High,Low
+666,18,Male,11,71,88,79,55,Yes,Tutoring,Medium,Low
+667,17,Male,9,92,98,60,65,No,Tutoring,Low,Low
+668,18,Male,6,52,77,77,73,Yes,Tutoring,High,Low
+669,18,Male,2,59,82,93,97,No,Self Study,High,Low
+670,20,Male,2,91,86,61,88,No,Self Study,High,High
+671,20,Female,5,70,58,88,79,No,Tutoring,Medium,Low
+672,17,Female,4,65,67,75,94,No,Group Study,Medium,Low
+673,21,Female,11,61,70,62,62,Yes,Tutoring,High,Low
+674,20,Male,2,51,51,57,54,No,Tutoring,High,Low
+675,21,Female,3,90,92,77,74,No,Tutoring,High,Low
+676,16,Female,7,73,87,79,69,No,Group Study,High,Low
+677,20,Female,8,84,89,58,67,Yes,Group Study,High,Low
+678,24,Male,6,79,85,88,96,Yes,Group Study,High,High
+679,17,Male,11,79,99,80,67,No,Self Study,Low,Low
+680,16,Male,5,96,92,70,51,No,Group Study,High,Low
+681,24,Male,1,84,86,96,59,No,Self Study,Medium,Low
+682,24,Female,8,68,64,83,94,No,Self Study,Medium,Low
+683,24,Female,3,99,77,80,99,No,Group Study,Medium,High
+684,21,Female,6,57,67,74,96,No,Group Study,High,Low
+685,23,Female,3,75,83,61,61,Yes,Group Study,Medium,Low
+686,16,Male,7,98,71,50,96,No,Self Study,Low,High
+687,19,Male,7,89,60,71,62,No,Tutoring,High,Low
+688,16,Male,9,56,62,89,99,No,Group Study,Medium,Low
+689,23,Female,5,79,53,86,96,No,Group Study,Low,High
+690,16,Male,8,56,71,96,60,No,Group Study,Low,Low
+691,18,Male,10,52,56,50,68,No,Self Study,Medium,Low
+692,19,Female,10,50,92,50,84,Yes,Self Study,Low,Low
+693,23,Female,8,85,73,91,88,Yes,Tutoring,Medium,High
+694,21,Male,1,74,53,91,75,Yes,Group Study,Low,Low
+695,22,Male,5,86,77,70,95,Yes,Self Study,High,High
+696,23,Male,3,50,64,64,63,Yes,Tutoring,High,Low
+697,17,Male,1,64,50,66,94,Yes,Group Study,High,Low
+698,23,Male,4,86,52,71,93,No,Self Study,High,High
+699,18,Male,8,62,63,87,73,No,Group Study,High,Low
+700,22,Female,3,89,87,84,90,No,Group Study,Medium,High
+701,18,Female,10,57,99,94,50,No,Self Study,High,Low
+702,22,Female,2,54,50,65,100,No,Self Study,High,Low
+703,17,Male,11,58,87,57,92,No,Self Study,High,Low
+704,21,Female,9,50,87,96,71,Yes,Group Study,High,Low
+705,18,Male,10,85,70,66,72,No,Group Study,Low,Low
+706,18,Male,5,84,97,66,68,Yes,Tutoring,High,Low
+707,24,Female,7,51,78,75,67,Yes,Group Study,High,Low
+708,22,Male,11,89,54,62,61,No,Self Study,Medium,Low
+709,20,Male,11,72,98,66,77,No,Group Study,Low,Low
+710,22,Female,2,58,59,87,77,No,Tutoring,Medium,Low
+711,24,Female,9,83,77,66,82,No,Tutoring,High,High
+712,16,Female,9,95,70,97,68,No,Self Study,Medium,Low
+713,22,Male,4,63,99,63,77,No,Self Study,Medium,Low
+714,21,Female,4,53,56,94,98,No,Tutoring,High,Low
+715,24,Female,6,79,52,55,86,Yes,Tutoring,Low,High
+716,16,Male,10,80,94,84,75,No,Tutoring,Low,High
+717,19,Female,10,87,96,95,84,No,Self Study,Medium,High
+718,24,Female,10,60,69,63,83,Yes,Tutoring,High,Low
+719,19,Female,6,84,68,96,84,No,Tutoring,Medium,High
+720,18,Male,1,57,84,57,89,No,Self Study,Medium,Low
+721,24,Male,9,52,53,64,65,Yes,Group Study,Medium,Low
+722,17,Male,2,63,54,76,87,No,Group Study,High,Low
+723,19,Male,5,62,50,62,62,No,Tutoring,High,Low
+724,21,Female,9,94,53,98,72,No,Group Study,Low,Low
+725,17,Male,4,81,61,80,71,No,Group Study,High,Low
+726,23,Male,11,83,76,84,65,No,Group Study,Medium,Low
+727,23,Female,3,94,91,55,77,No,Group Study,Medium,High
+728,16,Female,7,68,72,54,97,Yes,Tutoring,Low,Low
+729,18,Female,6,87,74,71,84,No,Group Study,High,High
+730,24,Male,8,65,70,98,94,No,Group Study,Medium,Low
+731,20,Male,3,51,73,72,95,Yes,Self Study,Low,Low
+732,21,Male,5,89,74,74,57,Yes,Tutoring,Low,Low
+733,19,Female,10,66,94,83,93,No,Self Study,Medium,Low
+734,17,Female,4,83,95,75,71,Yes,Self Study,Medium,Low
+735,23,Male,4,91,81,96,70,No,Tutoring,High,Low
+736,21,Female,4,65,81,54,75,No,Group Study,Low,Low
+737,20,Female,10,87,54,75,89,Yes,Self Study,Medium,High
+738,24,Female,8,51,85,69,70,No,Tutoring,Low,Low
+739,16,Male,6,51,95,55,74,No,Group Study,High,Low
+740,20,Female,3,75,91,55,90,Yes,Tutoring,Medium,High
+741,21,Female,10,62,98,99,50,Yes,Self Study,High,Low
+742,20,Male,5,96,91,67,55,Yes,Group Study,Low,Low
+743,21,Male,6,80,88,53,72,Yes,Group Study,High,Low
+744,21,Female,5,83,65,66,100,No,Tutoring,High,High
+745,22,Female,6,88,82,63,72,Yes,Group Study,Low,Low
+746,19,Male,8,52,98,63,92,Yes,Self Study,High,Low
+747,23,Male,7,57,70,62,92,Yes,Self Study,Low,Low
+748,22,Female,5,72,58,56,72,Yes,Self Study,Medium,Low
+749,24,Female,10,63,55,93,81,Yes,Tutoring,Low,Low
+750,22,Female,6,76,100,64,79,No,Group Study,Low,High
+751,18,Female,4,78,94,68,62,Yes,Group Study,Medium,Low
+752,18,Male,9,88,84,92,92,No,Group Study,Low,High
+753,23,Female,4,88,88,96,67,Yes,Self Study,Medium,Low
+754,20,Female,1,50,71,93,72,Yes,Group Study,Medium,Low
+755,19,Male,7,66,90,84,64,Yes,Self Study,Low,Low
+756,23,Female,7,90,54,66,82,Yes,Group Study,High,High
+757,21,Male,4,79,91,84,70,Yes,Self Study,High,Low
+758,17,Female,3,62,72,68,88,Yes,Group Study,Medium,Low
+759,19,Female,8,70,66,69,72,Yes,Tutoring,High,Low
+760,19,Male,5,68,61,85,76,Yes,Tutoring,High,Low
+761,21,Male,10,68,72,84,94,No,Self Study,Low,Low
+762,21,Female,7,74,65,81,93,Yes,Self Study,Medium,Low
+763,16,Female,4,71,52,97,67,No,Group Study,Medium,Low
+764,23,Female,4,80,79,93,73,Yes,Group Study,Low,Low
+765,21,Male,8,66,71,89,100,No,Tutoring,High,Low
+766,18,Female,8,72,58,73,96,Yes,Group Study,Medium,Low
+767,24,Male,2,81,78,66,89,Yes,Self Study,High,High
+768,17,Male,2,59,96,56,100,Yes,Self Study,Medium,Low
+769,23,Female,3,59,86,92,91,No,Self Study,Medium,Low
+770,18,Male,3,85,72,99,56,No,Self Study,Medium,Low
+771,20,Female,1,57,62,50,99,No,Self Study,Medium,Low
+772,21,Female,3,69,81,84,97,No,Tutoring,High,Low
+773,21,Female,6,81,95,81,69,Yes,Tutoring,High,Low
+774,19,Female,8,99,96,85,76,Yes,Self Study,High,High
+775,18,Female,10,63,97,62,55,Yes,Group Study,High,Low
+776,19,Male,6,99,72,55,76,No,Self Study,Low,High
+777,16,Male,5,77,94,63,58,Yes,Tutoring,Medium,Low
+778,19,Female,4,95,66,86,94,No,Self Study,Medium,High
+779,16,Female,3,73,89,97,80,No,Tutoring,Medium,Low
+780,16,Male,4,64,70,64,70,No,Tutoring,Low,Low
+781,21,Male,7,71,51,96,75,No,Self Study,High,Low
+782,20,Male,1,79,86,53,89,No,Self Study,Medium,High
+783,19,Male,7,53,55,89,97,Yes,Group Study,High,Low
+784,18,Female,1,62,93,65,94,No,Tutoring,High,Low
+785,16,Female,2,72,67,77,62,No,Group Study,Low,Low
+786,21,Male,4,57,79,65,98,Yes,Self Study,Low,Low
+787,17,Female,1,67,71,53,72,No,Tutoring,High,Low
+788,23,Male,11,61,82,94,69,No,Group Study,Medium,Low
+789,20,Female,11,80,79,75,86,Yes,Group Study,Medium,High
+790,22,Male,11,63,66,77,77,Yes,Group Study,Low,Low
+791,17,Female,9,83,92,81,66,Yes,Self Study,Low,Low
+792,23,Male,6,67,81,94,77,No,Self Study,Low,Low
+793,17,Male,1,83,91,51,90,Yes,Self Study,Low,High
+794,19,Female,1,60,100,80,51,Yes,Tutoring,Low,Low
+795,16,Male,6,90,63,52,74,Yes,Self Study,Low,Low
+796,20,Female,4,61,59,57,99,No,Tutoring,Low,Low
+797,24,Female,4,98,96,73,90,Yes,Group Study,Medium,High
+798,16,Male,11,64,100,64,55,No,Group Study,Low,Low
+799,24,Female,6,80,85,92,60,No,Self Study,Low,Low
+800,23,Female,11,98,83,80,87,Yes,Group Study,Medium,High
+801,21,Female,7,78,58,58,55,No,Self Study,Medium,Low
+802,22,Female,9,75,91,88,94,No,Tutoring,High,High
+803,18,Female,10,67,77,94,60,Yes,Group Study,Low,Low
+804,16,Male,5,81,60,51,63,No,Self Study,Low,Low
+805,20,Female,9,71,63,57,51,Yes,Group Study,Low,Low
+806,17,Female,4,87,88,56,89,No,Group Study,Low,High
+807,20,Female,10,66,96,93,52,No,Self Study,High,Low
+808,23,Female,2,72,68,100,84,Yes,Group Study,Medium,Low
+809,24,Female,3,73,64,88,82,Yes,Group Study,Medium,Low
+810,17,Male,11,99,77,91,73,No,Group Study,Low,Low
+811,18,Female,1,57,73,65,68,No,Group Study,Low,Low
+812,18,Male,6,90,57,84,67,Yes,Tutoring,Low,Low
+813,16,Male,6,55,92,79,98,No,Group Study,High,Low
+814,23,Male,1,54,58,59,73,No,Group Study,High,Low
+815,21,Male,11,93,96,87,94,No,Self Study,Medium,High
+816,23,Female,3,78,82,67,84,No,Tutoring,Low,High
+817,24,Male,5,77,82,99,50,Yes,Self Study,Low,Low
+818,20,Male,3,60,68,54,85,Yes,Self Study,Low,Low
+819,18,Female,10,50,52,78,74,Yes,Self Study,Low,Low
+820,20,Female,3,92,59,88,94,Yes,Tutoring,High,High
+821,20,Female,10,68,89,83,98,Yes,Self Study,Medium,Low
+822,20,Male,3,58,96,92,92,Yes,Self Study,Medium,Low
+823,18,Female,5,76,91,94,83,No,Self Study,High,High
+824,19,Female,5,83,50,72,74,Yes,Group Study,Low,Low
+825,24,Male,4,93,78,54,65,No,Self Study,Medium,Low
+826,24,Female,1,53,99,79,83,No,Tutoring,Medium,Low
+827,17,Female,5,85,83,55,78,No,Tutoring,High,High
+828,23,Female,10,67,100,95,68,Yes,Group Study,Low,Low
+829,23,Female,5,64,62,93,72,No,Tutoring,Medium,Low
+830,22,Male,4,100,50,53,68,Yes,Tutoring,Low,Low
+831,23,Female,6,62,83,78,74,No,Group Study,Medium,Low
+832,18,Female,10,68,78,72,65,No,Self Study,High,Low
+833,21,Male,4,98,97,55,100,Yes,Group Study,Low,High
+834,16,Female,7,55,96,81,58,No,Self Study,High,Low
+835,22,Male,7,97,62,91,50,No,Self Study,Medium,Low
+836,16,Female,2,61,97,67,91,No,Tutoring,High,Low
+837,24,Male,3,100,98,64,68,No,Group Study,High,Low
+838,16,Male,1,86,78,89,82,Yes,Tutoring,High,High
+839,16,Male,8,66,88,81,83,No,Tutoring,Medium,Low
+840,22,Male,9,72,73,58,65,No,Self Study,Low,Low
+841,17,Female,4,75,75,86,93,Yes,Tutoring,High,High
+842,20,Male,6,78,66,59,89,No,Group Study,Low,High
+843,23,Female,9,82,56,69,67,No,Tutoring,Medium,Low
+844,23,Male,6,76,62,55,83,No,Tutoring,Low,High
+845,18,Male,9,74,54,97,74,No,Self Study,High,Low
+846,22,Male,4,59,75,52,94,Yes,Group Study,High,Low
+847,18,Female,8,96,98,91,55,No,Tutoring,High,Low
+848,21,Male,9,72,52,60,70,Yes,Self Study,High,Low
+849,21,Female,4,70,56,92,55,No,Tutoring,High,Low
+850,18,Female,5,70,98,66,81,No,Group Study,High,Low
+851,22,Female,8,92,88,81,90,No,Tutoring,Medium,High
+852,18,Female,10,62,50,53,97,Yes,Tutoring,Medium,Low
+853,23,Female,6,86,98,53,92,No,Self Study,Medium,High
+854,19,Female,7,82,66,66,88,No,Tutoring,Low,High
+855,16,Female,3,73,92,90,80,Yes,Self Study,Low,Low
+856,19,Female,7,93,74,68,91,Yes,Group Study,Medium,High
+857,22,Female,8,60,52,54,59,Yes,Tutoring,Low,Low
+858,19,Male,10,66,64,81,79,Yes,Group Study,Low,Low
+859,21,Male,6,53,78,71,67,No,Group Study,High,Low
+860,24,Male,10,96,92,55,73,No,Tutoring,High,Low
+861,16,Male,9,74,81,84,58,No,Self Study,Low,Low
+862,20,Male,6,79,75,71,80,No,Group Study,Low,High
+863,22,Female,9,58,65,50,64,Yes,Group Study,Medium,Low
+864,16,Female,4,70,74,69,53,No,Tutoring,Low,Low
+865,19,Female,8,69,77,71,89,No,Tutoring,High,Low
+866,21,Female,11,68,58,97,58,No,Tutoring,Low,Low
+867,17,Female,4,68,50,60,94,No,Tutoring,Medium,Low
+868,20,Female,2,61,78,62,58,Yes,Tutoring,High,Low
+869,16,Female,10,86,71,91,75,No,Tutoring,High,High
+870,21,Male,11,91,65,52,53,No,Self Study,High,Low
+871,21,Male,9,66,90,58,66,No,Group Study,High,Low
+872,19,Male,5,86,100,61,65,Yes,Self Study,Low,Low
+873,23,Male,4,97,93,72,64,Yes,Self Study,Medium,Low
+874,19,Female,2,88,100,63,84,No,Tutoring,Low,High
+875,23,Female,1,77,90,82,54,No,Group Study,Low,Low
+876,23,Female,11,90,56,67,54,No,Self Study,High,Low
+877,20,Male,7,84,63,98,69,Yes,Tutoring,Medium,Low
+878,19,Female,6,96,78,90,64,No,Tutoring,High,Low
+879,17,Female,2,97,68,58,67,No,Group Study,Low,Low
+880,18,Female,8,67,68,72,96,No,Self Study,Low,Low
+881,18,Male,11,63,51,59,51,Yes,Self Study,High,Low
+882,19,Female,4,84,90,68,78,No,Self Study,Low,High
+883,19,Male,8,93,94,96,62,No,Tutoring,Low,Low
+884,20,Male,7,90,64,54,53,Yes,Group Study,High,Low
+885,19,Male,5,56,52,96,91,Yes,Group Study,Low,Low
+886,23,Male,10,90,60,72,94,No,Self Study,Medium,High
+887,21,Female,10,62,95,79,59,Yes,Tutoring,High,Low
+888,21,Male,8,67,79,74,80,No,Self Study,Medium,Low
+889,23,Male,9,86,89,77,90,Yes,Group Study,Low,High
+890,22,Female,5,62,67,83,57,Yes,Tutoring,Low,Low
+891,23,Female,10,85,100,94,52,No,Self Study,High,Low
+892,17,Male,5,80,97,97,97,No,Self Study,Low,High
+893,24,Female,2,51,51,96,95,No,Tutoring,High,Low
+894,16,Male,5,65,81,74,58,Yes,Group Study,High,Low
+895,23,Male,3,58,57,59,79,No,Tutoring,High,Low
+896,19,Male,7,58,71,63,60,No,Self Study,High,Low
+897,19,Male,10,87,55,91,84,No,Self Study,High,High
+898,20,Female,5,60,61,95,86,No,Self Study,Medium,Low
+899,23,Male,8,71,96,79,91,No,Self Study,High,Low
+900,20,Female,1,82,89,90,62,Yes,Group Study,Medium,Low
+901,23,Female,3,85,85,74,85,No,Group Study,Low,High
+902,16,Female,3,94,64,63,62,No,Self Study,High,Low
+903,24,Female,9,72,77,84,61,Yes,Group Study,Low,Low
+904,21,Male,5,94,98,97,86,No,Group Study,High,High
+905,18,Female,9,94,94,83,59,No,Group Study,Medium,Low
+906,23,Male,9,83,67,59,58,No,Self Study,Medium,Low
+907,24,Female,1,58,51,84,56,No,Tutoring,Medium,Low
+908,21,Female,2,73,62,60,51,No,Tutoring,Low,Low
+909,22,Male,5,57,94,60,72,Yes,Tutoring,High,Low
+910,16,Male,4,56,64,70,88,Yes,Self Study,Low,Low
+911,20,Male,10,85,69,70,89,Yes,Group Study,Medium,High
+912,20,Female,9,67,78,71,88,No,Group Study,Low,Low
+913,19,Female,7,52,91,94,70,Yes,Self Study,Medium,Low
+914,21,Male,6,77,78,56,72,No,Self Study,Medium,Low
+915,22,Male,7,55,52,66,78,No,Tutoring,Medium,Low
+916,24,Male,1,93,68,51,63,No,Tutoring,High,Low
+917,16,Male,1,93,52,61,75,Yes,Self Study,High,High
+918,21,Female,8,70,63,91,100,Yes,Tutoring,Medium,Low
+919,22,Male,2,77,89,67,54,Yes,Group Study,Low,Low
+920,18,Male,10,89,53,60,80,No,Self Study,Low,High
+921,23,Male,11,50,60,65,74,Yes,Self Study,High,Low
+922,20,Male,9,85,80,98,80,No,Group Study,Medium,High
+923,24,Female,7,70,92,100,99,Yes,Group Study,Low,Low
+924,20,Male,6,92,81,67,69,Yes,Group Study,Medium,Low
+925,24,Female,1,84,76,84,93,No,Tutoring,Low,High
+926,19,Male,1,62,79,75,66,No,Self Study,High,Low
+927,24,Male,2,98,92,65,94,Yes,Tutoring,Medium,High
+928,20,Female,6,59,51,55,51,Yes,Group Study,Medium,Low
+929,24,Male,6,93,98,93,74,Yes,Tutoring,Low,Low
+930,18,Female,2,96,58,92,62,No,Group Study,Low,Low
+931,19,Female,1,59,77,96,88,No,Tutoring,Low,Low
+932,24,Male,10,95,80,96,77,Yes,Tutoring,Medium,High
+933,21,Female,5,62,83,97,91,Yes,Group Study,High,Low
+934,17,Female,5,86,64,91,55,No,Tutoring,High,Low
+935,22,Female,2,87,97,61,52,Yes,Self Study,Low,Low
+936,17,Female,6,73,74,62,84,No,Tutoring,High,Low
+937,17,Female,9,51,85,53,67,No,Tutoring,Low,Low
+938,16,Female,2,71,57,88,60,No,Self Study,High,Low
+939,18,Female,10,66,58,51,69,No,Group Study,Medium,Low
+940,21,Female,2,85,86,75,54,No,Self Study,Low,Low
+941,23,Male,3,63,97,76,68,No,Tutoring,High,Low
+942,24,Male,7,59,94,76,71,Yes,Group Study,Medium,Low
+943,22,Female,6,84,88,64,68,No,Tutoring,High,Low
+944,19,Male,8,74,81,57,96,No,Tutoring,Medium,Low
+945,21,Female,8,52,66,56,65,Yes,Self Study,Medium,Low
+946,20,Female,6,96,84,96,73,No,Self Study,High,Low
+947,23,Male,11,87,86,95,90,Yes,Group Study,High,High
+948,16,Female,10,66,68,89,53,No,Group Study,Medium,Low
+949,16,Female,3,61,93,61,64,Yes,Group Study,Medium,Low
+950,21,Female,3,73,78,62,74,Yes,Tutoring,Medium,Low
+951,17,Female,1,78,56,92,93,No,Self Study,Low,High
+952,20,Male,7,92,77,66,84,No,Self Study,Medium,High
+953,16,Female,5,74,58,66,63,No,Self Study,Low,Low
+954,22,Female,4,85,77,85,98,No,Group Study,Medium,High
+955,16,Female,10,75,55,70,68,Yes,Self Study,Low,Low
+956,19,Male,4,87,78,57,87,Yes,Self Study,Medium,High
+957,24,Female,4,50,66,54,85,Yes,Self Study,Medium,Low
+958,16,Male,6,69,65,75,56,No,Group Study,Medium,Low
+959,19,Male,8,77,72,65,79,Yes,Self Study,High,High
+960,21,Female,8,65,80,85,68,No,Group Study,High,Low
+961,21,Female,5,96,52,77,98,No,Self Study,Medium,High
+962,23,Male,6,66,70,78,74,Yes,Self Study,Low,Low
+963,16,Female,4,89,75,96,65,No,Self Study,Low,Low
+964,22,Male,11,77,85,61,96,Yes,Group Study,Medium,High
+965,16,Male,9,61,91,86,89,No,Group Study,High,Low
+966,22,Female,8,76,86,79,100,Yes,Self Study,Low,High
+967,18,Female,10,91,71,72,57,No,Tutoring,High,Low
+968,23,Male,10,96,91,65,67,Yes,Group Study,Low,Low
+969,18,Male,1,79,61,63,77,Yes,Group Study,Medium,High
+970,16,Male,2,90,91,59,65,No,Self Study,High,Low
+971,23,Male,9,83,62,56,68,No,Tutoring,Low,Low
+972,18,Female,8,86,60,94,91,Yes,Self Study,Medium,High
+973,17,Female,3,55,65,86,66,No,Group Study,Medium,Low
+974,16,Female,8,56,57,78,94,No,Group Study,Medium,Low
+975,18,Female,1,81,89,52,62,No,Self Study,High,Low
+976,17,Female,10,81,89,64,56,Yes,Self Study,High,Low
+977,17,Male,4,74,94,85,76,Yes,Tutoring,Medium,Low
+978,21,Female,3,82,51,96,59,No,Tutoring,High,Low
+979,16,Female,6,56,79,95,83,No,Group Study,Low,Low
+980,17,Female,7,61,79,68,85,Yes,Tutoring,Medium,Low
+981,21,Female,4,65,61,62,74,No,Tutoring,Medium,Low
+982,18,Female,7,65,59,91,55,Yes,Group Study,High,Low
+983,19,Male,9,92,93,70,73,No,Group Study,Medium,Low
+984,16,Male,11,85,60,86,67,No,Group Study,Low,Low
+985,23,Male,2,62,64,76,72,No,Group Study,High,Low
+986,22,Female,11,56,65,78,55,Yes,Self Study,High,Low
+987,22,Male,3,85,66,69,78,Yes,Group Study,Medium,High
+988,18,Male,5,96,75,74,74,Yes,Group Study,Medium,Low
+989,18,Female,3,100,51,55,66,Yes,Group Study,Medium,Low
+990,17,Female,11,58,99,85,95,No,Tutoring,High,Low
+991,16,Female,8,81,61,51,73,No,Group Study,Medium,Low
+992,22,Male,10,60,100,71,60,Yes,Self Study,Low,Low
+993,22,Male,8,57,75,81,75,No,Self Study,Medium,Low
+994,17,Female,8,82,72,65,100,No,Group Study,Medium,High
+995,22,Female,9,72,67,67,83,Yes,Self Study,High,Low
+996,23,Male,4,74,81,54,77,No,Tutoring,Medium,Low
+997,16,Male,5,57,98,85,52,No,Group Study,High,Low
+998,24,Female,5,94,87,79,60,Yes,Self Study,Medium,Low
+999,22,Female,8,71,96,94,87,No,Self Study,Low,Low
+1000,18,Male,7,53,52,68,63,No,Group Study,Low,Low
